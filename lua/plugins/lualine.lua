@@ -1,0 +1,106 @@
+return {
+  "nvim-lualine/lualine.nvim",
+  -- opts = {
+  --   options = {
+  --     theme = {
+  --       normal = {
+  --         a = { fg = "#cba6f7", bg = "none", gui = "bold" },
+  --         b = { fg = "#cdd6f4", bg = "none" },
+  --         c = { fg = "#cdd6f4", bg = "none" },
+  --       },
+  --       insert = {
+  --         a = { fg = "#a6e3a1", bg = "none", gui = "bold" },
+  --         b = { fg = "#cdd6f4", bg = "none" },
+  --         c = { fg = "#cdd6f4", bg = "none" },
+  --       },
+  --       visual = {
+  --         a = { fg = "#f38ba8", bg = "none", gui = "bold" },
+  --         b = { fg = "#cdd6f4", bg = "none" },
+  --         c = { fg = "#cdd6f4", bg = "none" },
+  --       },
+  --       replace = {
+  --         a = { fg = "#fab387", bg = "none", gui = "bold" },
+  --         b = { fg = "#cdd6f4", bg = "none" },
+  --         c = { fg = "#cdd6f4", bg = "none" },
+  --       },
+  --       command = {
+  --         a = { fg = "#f9e2af", bg = "none", gui = "bold" },
+  --         b = { fg = "#cdd6f4", bg = "none" },
+  --         c = { fg = "#cdd6f4", bg = "none" },
+  --       },
+  --       inactive = {
+  --         a = { fg = "#585b70", bg = "none" },
+  --         b = { fg = "#585b70", bg = "none" },
+  --         c = { fg = "#585b70", bg = "none" },
+  --       },
+  --     },
+  --     component_separators = { left = "", right = "" },
+  --     section_separators = { left = "", right = "" },
+  --     globalstatus = true,
+  --   },
+  --   sections = {
+  --     lualine_a = {
+  --       {
+  --         "mode",
+  --         fmt = function(str)
+  --           return str:sub(1, 1)
+  --         end,
+  --       },
+  --     },
+  --     lualine_b = {
+  --       { "branch", color = { fg = "#89b4fa", bg = "none" } },
+  --       { "diff", color = { bg = "none" } },
+  --       { "diagnostics", color = { bg = "none" } },
+  --     },
+  --     lualine_c = {
+  --       { "filename", path = 1, color = { fg = "#cdd6f4", bg = "none" } },
+  --     },
+  --     lualine_x = {
+  --       {
+  --         require("noice").api.status.command.get,
+  --         cond = require("noice").api.status.command.has,
+  --         color = { fg = "#cba6f7", bg = "none" },
+  --       },
+  --       {
+  --         require("noice").api.status.mode.get,
+  --         cond = require("noice").api.status.mode.has,
+  --         color = { fg = "#f38ba8", bg = "none" },
+  --       },
+  --     },
+  --     lualine_y = {
+  --       {
+  --         function()
+  --           local clients = vim.lsp.get_clients({ bufnr = 0 })
+  --           if #clients == 0 then
+  --             return ""
+  --           end
+  --           local names = {}
+  --           for _, c in ipairs(clients) do
+  --             table.insert(names, c.name)
+  --           end
+  --           return "" .. table.concat(names, ", ")
+  --         end,
+  --         color = { fg = "#89dceb", bg = "none" },
+  --       },
+  --       { "filetype", color = { bg = "none" } },
+  --       { "progress", color = { fg = "#cdd6f4", bg = "none" } },
+  --       { "location", color = { fg = "#cdd6f4", bg = "none" } },
+  --       {
+  --         function()
+  --           return os.date("%H:%M")
+  --         end,
+  --         color = { fg = "#cba6f7", bg = "none", gui = "bold" },
+  --       },
+  --     },
+  --     lualine_z = {},
+  --   },
+  --   inactive_sections = {
+  --     lualine_a = {},
+  --     lualine_b = {},
+  --     lualine_c = { { "filename", path = 1, color = { fg = "#585b70", bg = "none" } } },
+  --     lualine_x = { { "location", color = { fg = "#585b70", bg = "none" } } },
+  --     lualine_y = {},
+  --     lualine_z = {},
+  --   },
+  -- },
+}
